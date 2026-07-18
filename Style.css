@@ -1,0 +1,24 @@
+header {
+	background-color: orange;
+	text-align: center;
+}
+
+section {
+	border: 2px solid blue;
+	margin: 10px 10px;
+	padding: 15px 15px;	
+}
+
+div {
+	border-bottom: 2px solid orange;
+	border-top: 2px solid yellow;
+	margin: 30px 30px;
+}
+
+table {
+	border: 1px dashed gray;
+}
+
+price {
+	color: yellow;
+}
